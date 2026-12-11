@@ -1,4 +1,7 @@
 #include "BoardGame_Framework.h"
+#include "Infinity_Game.h"
+#include "Diamond_Game.h"
+#include "Misere_Game.h"
 #include "XO_Game.h"
 #include "Memory_XO.h"
 #include "Obstacles_Game.h"
@@ -31,6 +34,33 @@ void play_obstacles(){
     game.run();
 }
 
+void play_misere() {
+    auto ui = std::make_shared<MisereConsoleUI>();
+    auto board = std::make_shared<MisereBoard>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
+void play_diamond() {
+    auto ui = std::make_shared<DiamondConsoleUI>();
+    auto board = std::make_shared<DiamondBoard>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
+void play_infinity() {
+    auto ui = std::make_shared<InfinityConsoleUI>();
+    auto board = std::make_shared<InfinityBoard>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
 int main() {
     while (true) {
         std::cout << "\n==============================\n"
@@ -39,6 +69,9 @@ int main() {
             << "1. Classic X-O (3x3)\n"
             << "2. Memory X-O (3x3)\n"
             << "3. Obstacles X-O (6x6)\n"
+            << "4. Misere X-O (3x3)\n"
+            << "5. Diamond X-O (6x6)\n"
+            << "6. Infinity X-O (Infinite)\n"
             << "0. Exit\n"
             << "Choose a game: ";
 
@@ -60,6 +93,15 @@ int main() {
             break;
         case 3:
             play_obstacles();
+            break;
+        case 4:
+            play_misere();
+            break;
+        case 5:
+            play_diamond();
+            break;
+        case 6:
+            play_infinity();
             break;
         default:
             std::cout << "Invalid choice. Try again.\n";
