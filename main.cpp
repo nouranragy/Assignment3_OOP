@@ -1,10 +1,13 @@
-#include<limits>
+#include <limits>
 #include "BoardGame_Framework.h"
+#include "Infinity_Game.h"
+#include "Diamond_Game.h"
+#include "Misere_Game.h"
 #include "XO_Game.h"
 #include "Memory_XO.h"
 #include "Obstacles_Game.h"
-#include"SUS.h"
-#include"fourInaRow.h"
+#include "SUS.h"
+#include "fourInaRow.h"
 #include <iostream>
 
 void play_xo() {
@@ -25,7 +28,7 @@ void play_memory_xo() {
     game.run();
 }
 
-void play_obstacles(){
+void play_obstacles() {
     auto ui = std::make_shared<ObstaclesConsoleUI>();
     auto board = std::make_shared<ObstaclesBoard>();
     auto players = ui->setup_players();
@@ -34,8 +37,7 @@ void play_obstacles(){
     game.run();
 }
 
-void play_SUS()
-{
+void play_SUS() {
     auto ui = std::make_shared<SUSconsoleUI>();
     auto board = std::make_shared<SUSboard>();
     auto players = ui->setup_players();
@@ -43,14 +45,43 @@ void play_SUS()
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
-void play_fourInaRow()
-{
-    auto ui = std::make_shared<fourInaRowConsoleUI>();
-    auto board = std::make_shared<fourInaRow>();
+
+void play_misere() {
+    auto ui = std::make_shared<MisereConsoleUI>();
+    auto board = std::make_shared<MisereBoard>();
     auto players = ui->setup_players();
+
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+
+void play_fourInaRow() {
+    auto ui = std::make_shared<fourInaRowConsoleUI>();
+    auto board = std::make_shared<fourInaRow>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
+void play_diamond() {
+    auto ui = std::make_shared<DiamondConsoleUI>();
+    auto board = std::make_shared<DiamondBoard>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
+void play_infinity() {
+    auto ui = std::make_shared<InfinityConsoleUI>();
+    auto board = std::make_shared<InfinityBoard>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
 int main() {
     while (true) {
         std::cout << "\n==============================\n"
@@ -60,7 +91,10 @@ int main() {
             << "2. Memory X-O (3x3)\n"
             << "3. Obstacles X-O (6x6)\n"
             << "4. Classic SUS (3x3)\n"
-            << "5. Four In a Row(6x7)\n"
+            << "5. Four In a Row (6x7)\n"
+            << "6. Misere X-O (3x3)\n"
+            << "7. Diamond X-O (6x6)\n"
+            << "8. Infinity X-O (Infinite)\n"
             << "0. Exit\n"
             << "Choose a game: ";
 
@@ -88,6 +122,15 @@ int main() {
             break;
         case 5:
             play_fourInaRow();
+            break;
+        case 6:
+            play_misere();
+            break;
+        case 7:
+            play_diamond();
+            break;
+        case 8:
+            play_infinity();
             break;
         default:
             std::cout << "Invalid choice. Try again.\n";
