@@ -4,6 +4,7 @@
 #include "Memory_XO.h"
 #include "Obstacles_Game.h"
 #include"SUS.h"
+#include"fourInaRow.h"
 #include <iostream>
 
 void play_xo() {
@@ -42,6 +43,14 @@ void play_SUS()
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+void play_fourInaRow()
+{
+    auto ui = std::make_shared<fourInaRowConsoleUI>();
+    auto board = std::make_shared<fourInaRow>();
+    auto players = ui->setup_players();
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
 int main() {
     while (true) {
         std::cout << "\n==============================\n"
@@ -51,6 +60,7 @@ int main() {
             << "2. Memory X-O (3x3)\n"
             << "3. Obstacles X-O (6x6)\n"
             << "4. Classic SUS (3x3)\n"
+            << "5. Four In a Row(6x7)\n"
             << "0. Exit\n"
             << "Choose a game: ";
 
@@ -75,6 +85,9 @@ int main() {
             break;
         case 4:
             play_SUS();
+            break;
+        case 5:
+            play_fourInaRow();
             break;
         default:
             std::cout << "Invalid choice. Try again.\n";
