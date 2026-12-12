@@ -8,6 +8,8 @@
 #include "Obstacles_Game.h"
 #include "SUS.h"
 #include "fourInaRow.h"
+#include "TicTacToe5x5_Game.h"
+#include "Word_Game.h"
 #include <iostream>
 
 void play_xo() {
@@ -81,6 +83,27 @@ void play_infinity() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+void play_tictactoe5x5() {
+    auto ui = std::make_shared<TicTacToe5x5ConsoleUI>();
+    auto board = std::make_shared<TicTacToe5x5Board>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+void play_word() {
+    if(!WordBoard::load_dictionary()) {
+        std::cout << "Error: could not open \"dic.txt\". Put it in the same folder you run the program from.\n";
+        return;
+    }
+    auto ui = std::make_shared<WordConsoleUI>();
+    auto board = std::make_shared<WordBoard>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+    
+}
 
 int main() {
     while (true) {
@@ -95,6 +118,8 @@ int main() {
             << "6. Misere X-O (3x3)\n"
             << "7. Diamond X-O (6x6)\n"
             << "8. Infinity X-O (Infinite)\n"
+            << "9. Tic-Tac-Toe (5x5)\n"
+            << "10. Word Tic-Tac-Toe\n"
             << "0. Exit\n"
             << "Choose a game: ";
 
@@ -131,6 +156,12 @@ int main() {
             break;
         case 8:
             play_infinity();
+            break;
+        case 9:
+            play_tictactoe5x5();
+            break;
+        case 10:
+            play_word();
             break;
         default:
             std::cout << "Invalid choice. Try again.\n";
