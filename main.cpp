@@ -11,6 +11,7 @@
 #include "TicTacToe5x5_Game.h"
 #include "Word_Game.h"
 #include <iostream>
+#include <string>
 
 void play_xo() {
     auto ui = std::make_shared<XOConsoleUI>();
@@ -92,10 +93,23 @@ void play_tictactoe5x5() {
     game.run();
 }
 void play_word() {
-    if(!WordBoard::load_dictionary()) {
-        std::cout << "Error: could not open \"dic.txt\". Put it in the same folder you run the program from.\n";
+
+    static bool dictionary_ready = false;
+
+    if(!dictionary_ready) {
+        std::string path;
+        std::cout << "Enter the dictionary file name (press Enter for dic.txt):";
+        std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+        std::getline(std::cin, path);
+        if(path.empty()) path = "dic.txt";
+
+        if(!WordBoard::load_dictionary(path)) {
+        std::cout << "Error: could not open \"" << path <<"\". Put it in the same folder you run the program from.\n";
         return;
     }
+    dictionary_ready = true;
+    }
+    
     auto ui = std::make_shared<WordConsoleUI>();
     auto board = std::make_shared<WordBoard>();
     auto players = ui->setup_players();
