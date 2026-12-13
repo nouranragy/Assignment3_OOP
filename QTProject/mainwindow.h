@@ -17,6 +17,13 @@ public:
     explicit MainWindow(QWidget *parent = nullptr);
     ~MainWindow() override;
 
+private slots:
+    void on_wordGameButton_clicked();
+
+    void on_TicTacToe5x5_clicked();
+
+    void on_Obstacles6x6_clicked();
+
 private:
     Ui::MainWindow *ui;
 };
