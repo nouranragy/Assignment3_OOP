@@ -33,16 +33,24 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         Word_Game.h
         Word_Game.cpp
         WordGameWindow.cpp
-        build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/dic.txt
+        # build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/dic.txt
         TicTacToe5x5_Game.h
         TicTacToe5x5_Game.cpp
         TicTacToe5x5Window.h
         TicTacToe5x5Window.cpp
         Obstacles_Game.h
-        Word_Game.cpp
+        # Word_Game.cpp
         ObstaclesWindow.h
         ObstaclesWindow.cpp
         Obstacles_Game.cpp
+        SUS.cpp
+        SUS.h
+        SUSWindow.h
+        SUSWindow.cpp
+        fourInaRow.cpp
+        fourInaRow.h
+        fourInARowWindow.h
+        fourInARowWindow.cpp
 
     )
 # Define target properties for Android with Qt 6 as:

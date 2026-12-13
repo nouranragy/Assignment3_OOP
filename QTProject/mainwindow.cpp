@@ -3,6 +3,8 @@
 #include "WordGameWindow.h"
 #include "TicTacToe5x5Window.h"
 #include "ObstaclesWindow.h"
+#include "SUSWindow.h"
+#include "FourInARowWindow.h"
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
@@ -34,5 +36,17 @@ void MainWindow::on_Obstacles6x6_clicked()
 {
     auto* obstaclesWindow = new ObstaclesWindow();
     obstaclesWindow->show();
+}
+
+void MainWindow::on_susButton_clicked()
+{
+    auto* susWindow = new SUSWindow();
+    susWindow->show();
+}
+
+void MainWindow::on_fourInARowButton_clicked()
+{
+    auto* fourWindow = new FourInARowWindow();
+    fourWindow->show();
 }
 

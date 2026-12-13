@@ -24,6 +24,9 @@ private slots:
 
     void on_Obstacles6x6_clicked();
 
+    void on_susButton_clicked();
+    void on_fourInARowButton_clicked();
+
 private:
     Ui::MainWindow *ui;
 };
