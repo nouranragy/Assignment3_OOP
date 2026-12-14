@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QPushButton" name="wordGameButton">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>50</y>
+      <width>141</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Word Tic-Tac-Toe</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="TicTacToe5x5">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>90</y>
+      <width>141</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Tic-Tac-Toe 5x5</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="Obstacles6x6">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>130</y>
+      <width>141</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Obstacles (X,O) 6x6</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="susButton">
+    <property name="geometry">
+     <rect>
+      <x>99</x>
+      <y>170</y>
+      <width>141</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>SUS</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="fourInARowButton">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>210</y>
+      <width>141</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Four In A Row</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="misereButton">
+    <property name="geometry">
+     <rect>
+      <x>102</x>
+      <y>250</y>
+      <width>141</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Misere Tic-Tac-Toe</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="diamondButton">
+    <property name="geometry">
+     <rect>
+      <x>102</x>
+      <y>290</y>
+      <width>141</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Diamond Tic-Tac-Toe</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="memoryButton">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>330</y>
+      <width>141</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Memory Tic-Tac-Toe</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="infinityButton">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>370</y>
+      <width>141</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Infinity Tic-Tac-Toe</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pyramidButton">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>410</y>
+      <width>141</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Pyramid Tic-Tac-Toe</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="xo4x4Button">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>450</y>
+      <width>141</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Tic-Tac-Toe 4x4 </string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
