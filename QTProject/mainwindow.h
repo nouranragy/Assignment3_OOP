@@ -27,6 +27,7 @@ private slots:
     void on_susButton_clicked();
     void on_fourInARowButton_clicked();
 
+<<<<<<< HEAD
     void on_misereButton_clicked();
 
     void on_diamondButton_clicked();
@@ -38,6 +39,8 @@ private slots:
     void on_pyramidButton_clicked();
     void on_xo4x4Button_clicked();
 
+=======
+>>>>>>> 26984ff502310e721c7632bf836675f5a64ca5e6
 private:
     Ui::MainWindow *ui;
 };

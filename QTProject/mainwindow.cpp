@@ -1,3 +1,4 @@
+
 #include "mainwindow.h"
 #include "./ui_mainwindow.h"
 #include "WordGameWindow.h"
@@ -12,7 +13,7 @@
 #include "PyramidWindow.h"
 #include "XO4x4Window.h"
 
-MainWindow::MainWindow(QWidget *parent)
+MainWindow::MainWindow(QWidget* parent)
     : QMainWindow(parent)
     , ui(new Ui::MainWindow)
 {
@@ -30,13 +31,11 @@ void MainWindow::on_wordGameButton_clicked()
     wordWindow->show();
 }
 
-
 void MainWindow::on_TicTacToe5x5_clicked()
 {
     auto* game5x5Window = new TicTacToe5x5Window();
     game5x5Window->show();
 }
-
 
 void MainWindow::on_Obstacles6x6_clicked()
 {
@@ -56,13 +55,11 @@ void MainWindow::on_fourInARowButton_clicked()
     fourWindow->show();
 }
 
-
 void MainWindow::on_misereButton_clicked()
 {
     auto* misereWindow = new MisereWindow();
     misereWindow->show();
 }
-
 
 void MainWindow::on_diamondButton_clicked()
 {
@@ -70,19 +67,18 @@ void MainWindow::on_diamondButton_clicked()
     diamondWindow->show();
 }
 
-
 void MainWindow::on_memoryButton_clicked()
 {
     auto* memoryWindow = new MemoryWindow();
     memoryWindow->show();
 }
 
-
 void MainWindow::on_infinityButton_clicked()
 {
     auto* infinityWindow = new InfinityWindow();
     infinityWindow->show();
 }
+
 void MainWindow::on_pyramidButton_clicked()
 {
     auto* pyramidWindow = new PyramidWindow();
@@ -94,4 +90,3 @@ void MainWindow::on_xo4x4Button_clicked()
     auto* xo4x4Window = new XO4x4Window();
     xo4x4Window->show();
 }
-
