@@ -79,58 +79,6 @@
      <string>Four In A Row</string>
     </property>
    </widget>
-   <widget class="QPushButton" name="misereButton">
-    <property name="geometry">
-     <rect>
-      <x>102</x>
-      <y>250</y>
-      <width>141</width>
-      <height>29</height>
-     </rect>
-    </property>
-    <property name="text">
-     <string>Misere Tic-Tac-Toe</string>
-    </property>
-   </widget>
-   <widget class="QPushButton" name="diamondButton">
-    <property name="geometry">
-     <rect>
-      <x>102</x>
-      <y>290</y>
-      <width>141</width>
-      <height>29</height>
-     </rect>
-    </property>
-    <property name="text">
-     <string>Diamond Tic-Tac-Toe</string>
-    </property>
-   </widget>
-   <widget class="QPushButton" name="memoryButton">
-    <property name="geometry">
-     <rect>
-      <x>100</x>
-      <y>330</y>
-      <width>141</width>
-      <height>29</height>
-     </rect>
-    </property>
-    <property name="text">
-     <string>Memory Tic-Tac-Toe</string>
-    </property>
-   </widget>
-   <widget class="QPushButton" name="infinityButton">
-    <property name="geometry">
-     <rect>
-      <x>100</x>
-      <y>370</y>
-      <width>141</width>
-      <height>29</height>
-     </rect>
-    </property>
-    <property name="text">
-     <string>Infinity Tic-Tac-Toe</string>
-    </property>
-   </widget>
   </widget>
   <widget class="QMenuBar" name="menubar">
    <property name="geometry">
@@ -138,7 +86,7 @@
      <x>0</x>
      <y>0</y>
      <width>800</width>
-     <height>26</height>
+     <height>25</height>
     </rect>
    </property>
   </widget>

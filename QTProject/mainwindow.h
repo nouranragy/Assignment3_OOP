@@ -27,14 +27,6 @@ private slots:
     void on_susButton_clicked();
     void on_fourInARowButton_clicked();
 
-    void on_misereButton_clicked();
-
-    void on_diamondButton_clicked();
-
-    void on_memoryButton_clicked();
-
-    void on_infinityButton_clicked();
-
 private:
     Ui::MainWindow *ui;
 };
