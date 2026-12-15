@@ -51,7 +51,22 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         fourInaRow.h
         fourInARowWindow.h
         fourInARowWindow.cpp
-
+        Misere_Game.h
+        Misere_Game.cpp
+        MisereWindow.h
+        MisereWindow.cpp
+        Diamond_Game.h
+        Diamond_Game.cpp
+        DiamondWindow.h
+        DiamondWindow.cpp
+        Memory_XO.h
+        Memory_XO.cpp
+        MemoryWindow.h
+        MemoryWindow.cpp
+        Infinity_Game.h
+        Infinity_Game.cpp
+        InfinityWindow.h
+        InfinityWindow.cpp
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET untitled APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR

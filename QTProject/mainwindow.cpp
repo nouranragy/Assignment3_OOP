@@ -5,6 +5,10 @@
 #include "ObstaclesWindow.h"
 #include "SUSWindow.h"
 #include "FourInARowWindow.h"
+#include "MisereWindow.h"
+#include "DiamondWindow.h"
+#include "MemoryWindow.h"
+#include "InfinityWindow.h"
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
@@ -48,5 +52,33 @@ void MainWindow::on_fourInARowButton_clicked()
 {
     auto* fourWindow = new FourInARowWindow();
     fourWindow->show();
+}
+
+
+void MainWindow::on_misereButton_clicked()
+{
+    auto* misereWindow = new MisereWindow();
+    misereWindow->show();
+}
+
+
+void MainWindow::on_diamondButton_clicked()
+{
+    auto* diamondWindow = new DiamondWindow();
+    diamondWindow->show();
+}
+
+
+void MainWindow::on_memoryButton_clicked()
+{
+    auto* memoryWindow = new MemoryWindow();
+    memoryWindow->show();
+}
+
+
+void MainWindow::on_infinityButton_clicked()
+{
+    auto* infinityWindow = new InfinityWindow();
+    infinityWindow->show();
 }
 
