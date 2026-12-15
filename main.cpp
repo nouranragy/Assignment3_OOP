@@ -1,3 +1,4 @@
+
 #include <limits>
 #include "BoardGame_Framework.h"
 #include "Infinity_Game.h"
@@ -10,6 +11,8 @@
 #include "fourInaRow.h"
 #include "TicTacToe5x5_Game.h"
 #include "Word_Game.h"
+#include "Pyramid_XO.h"
+#include "XO4x4.h"
 #include <iostream>
 #include <string>
 
@@ -84,6 +87,7 @@ void play_infinity() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+
 void play_tictactoe5x5() {
     auto ui = std::make_shared<TicTacToe5x5ConsoleUI>();
     auto board = std::make_shared<TicTacToe5x5Board>();
@@ -92,31 +96,50 @@ void play_tictactoe5x5() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+
 void play_word() {
 
     static bool dictionary_ready = false;
 
-    if(!dictionary_ready) {
+    if (!dictionary_ready) {
         std::string path;
         std::cout << "Enter the dictionary file name (press Enter for dic.txt):";
         std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
         std::getline(std::cin, path);
-        if(path.empty()) path = "dic.txt";
+        if (path.empty()) path = "dic.txt";
 
-        if(!WordBoard::load_dictionary(path)) {
-        std::cout << "Error: could not open \"" << path <<"\". Put it in the same folder you run the program from.\n";
-        return;
+        if (!WordBoard::load_dictionary(path)) {
+            std::cout << "Error: could not open \"" << path << "\". Put it in the same folder you run the program from.\n";
+            return;
+        }
+        dictionary_ready = true;
     }
-    dictionary_ready = true;
-    }
-    
+
     auto ui = std::make_shared<WordConsoleUI>();
     auto board = std::make_shared<WordBoard>();
     auto players = ui->setup_players();
 
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
-    
+
+}
+
+void play_pyramid() {
+    auto ui = std::make_shared<PyramidConsoleUI>();
+    auto board = std::make_shared<PyramidBoard>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
+void play_XO4x4() {
+    auto ui = std::make_shared<XO4x4ConsoleUI>();
+    auto board = std::make_shared<XO4x4Board>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
 }
 
 int main() {
@@ -134,6 +157,8 @@ int main() {
             << "8. Infinity X-O (Infinite)\n"
             << "9. Tic-Tac-Toe (5x5)\n"
             << "10. Word Tic-Tac-Toe\n"
+            << "11. Pyramid XO\n"
+            << "12. XO 4x4\n"
             << "0. Exit\n"
             << "Choose a game: ";
 
@@ -176,6 +201,12 @@ int main() {
             break;
         case 10:
             play_word();
+            break;
+        case 11:
+            play_pyramid();
+            break;
+        case 12:
+            play_XO4x4();
             break;
         default:
             std::cout << "Invalid choice. Try again.\n";
