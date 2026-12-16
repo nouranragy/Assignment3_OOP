@@ -8,5 +8,7 @@
         <file>images/infinity.jpeg</file>
         <file>images/memory.jpeg</file>
         <file>images/misere.jpeg</file>
+        <file>images/xo4x4.webp</file>
+        <file>images/pyramid.webp</file>
     </qresource>
 </RCC>

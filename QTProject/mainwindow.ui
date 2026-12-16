@@ -338,11 +338,26 @@ ui-&gt;pushButton_4-&gt;setFont(pixelFont);</string>
    <widget class="QPushButton" name="pyramidButton">
     <property name="geometry">
      <rect>
-      <x>270</x>
-      <y>890</y>
-      <width>141</width>
-      <height>29</height>
+      <x>100</x>
+      <y>650</y>
+      <width>171</width>
+      <height>51</height>
      </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border-top: 4px solid #bae6fd;
+    border-left: 4px solid #bae6fd;
+    border-bottom: 4px solid #0284c7;
+    border-right: 4px solid #0284c7;
+    border-radius: 0px;
+    padding: 8px 18px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #7dd3fc;</string>
     </property>
     <property name="text">
      <string>Pyramid Tic-Tac-Toe</string>
@@ -351,11 +366,26 @@ ui-&gt;pushButton_4-&gt;setFont(pixelFont);</string>
    <widget class="QPushButton" name="xo4x4Button">
     <property name="geometry">
      <rect>
-      <x>460</x>
-      <y>900</y>
-      <width>141</width>
-      <height>29</height>
+      <x>310</x>
+      <y>650</y>
+      <width>171</width>
+      <height>51</height>
      </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border-top: 4px solid #bae6fd;
+    border-left: 4px solid #bae6fd;
+    border-bottom: 4px solid #0284c7;
+    border-right: 4px solid #0284c7;
+    border-radius: 0px;
+    padding: 8px 18px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #7dd3fc;</string>
     </property>
     <property name="text">
      <string>Tic-Tac-Toe 4x4 </string>
@@ -562,6 +592,44 @@ ui-&gt;label_2-&gt;setPixmap(QPixmap(&quot;:/images/fourInaRow.png&quot;).scaled
      <bool>true</bool>
     </property>
    </widget>
+   <widget class="QLabel" name="label_10">
+    <property name="geometry">
+     <rect>
+      <x>90</x>
+      <y>460</y>
+      <width>181</width>
+      <height>171</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="resources.qrc">:/image/images/pyramid.webp</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_11">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>460</y>
+      <width>181</width>
+      <height>171</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="resources.qrc">:/image/images/xo4x4.webp</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
    <zorder>label_3</zorder>
    <zorder>wordGameButton</zorder>
    <zorder>TicTacToe5x5</zorder>
@@ -582,16 +650,10 @@ ui-&gt;label_2-&gt;setPixmap(QPixmap(&quot;:/images/fourInaRow.png&quot;).scaled
    <zorder>label_9</zorder>
    <zorder>misereButton</zorder>
    <zorder>memoryButton</zorder>
+   <zorder>label_10</zorder>
+   <zorder>label_11</zorder>
   </widget>
   <widget class="QMenuBar" name="menubar">
-   <property name="geometry">
-    <rect>
-     <x>0</x>
-     <y>0</y>
-     <width>1664</width>
-     <height>26</height>
-    </rect>
-   </property>
    <widget class="QMenu" name="menuFCAI_BOARD_GAMES">
     <property name="title">
      <string>FCAI BOARD GAMES</string>
