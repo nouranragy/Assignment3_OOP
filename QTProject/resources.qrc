@@ -3,5 +3,6 @@
         <file>images/SUS.png</file>
         <file>images/fourInaRow.png</file>
         <file>images/bg.png</file>
+        <file>images/header.png</file>
     </qresource>
 </RCC>
