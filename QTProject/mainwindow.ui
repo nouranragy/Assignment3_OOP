@@ -283,39 +283,6 @@ ui-&gt;label_2-&gt;setPixmap(QPixmap(&quot;:/images/fourInaRow.png&quot;).scaled
      <bool>true</bool>
     </property>
    </widget>
-   <widget class="QLabel" name="label_3">
-    <property name="geometry">
-     <rect>
-      <x>-10</x>
-      <y>-10</y>
-      <width>1651</width>
-      <height>871</height>
-     </rect>
-    </property>
-    <property name="text">
-     <string/>
-    </property>
-    <property name="pixmap">
-     <pixmap resource="resources.qrc">:/image/images/bg.png</pixmap>
-    </property>
-    <property name="scaledContents">
-     <bool>true</bool>
-    </property>
-   </widget>
-   <zorder>label_3</zorder>
-   <zorder>wordGameButton</zorder>
-   <zorder>TicTacToe5x5</zorder>
-   <zorder>Obstacles6x6</zorder>
-   <zorder>susButton</zorder>
-   <zorder>fourInARowButton</zorder>
-   <zorder>misereButton</zorder>
-   <zorder>diamondButton</zorder>
-   <zorder>memoryButton</zorder>
-   <zorder>infinityButton</zorder>
-   <zorder>pyramidButton</zorder>
-   <zorder>xo4x4Button</zorder>
-   <zorder>label</zorder>
-   <zorder>label_2</zorder>
   </widget>
   <widget class="QMenuBar" name="menubar">
    <property name="geometry">
