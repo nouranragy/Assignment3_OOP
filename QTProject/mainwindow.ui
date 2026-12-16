@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>800</width>
-    <height>600</height>
+    <width>1664</width>
+    <height>1100</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -17,8 +17,8 @@
    <widget class="QPushButton" name="wordGameButton">
     <property name="geometry">
      <rect>
-      <x>100</x>
-      <y>50</y>
+      <x>20</x>
+      <y>0</y>
       <width>141</width>
       <height>29</height>
      </rect>
@@ -30,8 +30,8 @@
    <widget class="QPushButton" name="TicTacToe5x5">
     <property name="geometry">
      <rect>
-      <x>100</x>
-      <y>90</y>
+      <x>170</x>
+      <y>0</y>
       <width>141</width>
       <height>29</height>
      </rect>
@@ -43,8 +43,8 @@
    <widget class="QPushButton" name="Obstacles6x6">
     <property name="geometry">
      <rect>
-      <x>100</x>
-      <y>130</y>
+      <x>310</x>
+      <y>0</y>
       <width>141</width>
       <height>29</height>
      </rect>
@@ -56,11 +56,45 @@
    <widget class="QPushButton" name="susButton">
     <property name="geometry">
      <rect>
-      <x>99</x>
-      <y>170</y>
-      <width>141</width>
-      <height>29</height>
+      <x>20</x>
+      <y>430</y>
+      <width>171</width>
+      <height>51</height>
      </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border-top: 4px solid #bae6fd;
+    border-left: 4px solid #bae6fd;
+    border-bottom: 4px solid #0284c7;
+    border-right: 4px solid #0284c7;
+    border-radius: 0px;
+    padding: 8px 18px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #7dd3fc;
+}
+QPushButton:pressed {
+    border-top: 4px solid #0284c7;
+    border-left: 4px solid #0284c7;
+    border-bottom: 4px solid #bae6fd;
+    border-right: 4px solid #bae6fd;
+    padding-top: 10px;
+    padding-left: 20px;
+}
+QPushButton {
+    border-image: url(:/images/btn_blue.png) 8 8 8 8 stretch;
+    border-width: 8px;
+    color: #0f172a;
+}
+int fontId = QFontDatabase::addApplicationFont(&quot;:/fonts/ArcadeClassic.ttf&quot;);
+QString family = QFontDatabase::applicationFontFamilies(fontId).at(0);
+QFont pixelFont(family, 14);
+pixelFont.setStyleStrategy(QFont::NoAntialias);
+ui-&gt;pushButton_4-&gt;setFont(pixelFont);</string>
     </property>
     <property name="text">
      <string>SUS</string>
@@ -69,11 +103,45 @@
    <widget class="QPushButton" name="fourInARowButton">
     <property name="geometry">
      <rect>
-      <x>100</x>
-      <y>210</y>
-      <width>141</width>
-      <height>29</height>
+      <x>210</x>
+      <y>428</y>
+      <width>181</width>
+      <height>51</height>
      </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border-top: 4px solid #bae6fd;
+    border-left: 4px solid #bae6fd;
+    border-bottom: 4px solid #0284c7;
+    border-right: 4px solid #0284c7;
+    border-radius: 0px;
+    padding: 8px 18px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #7dd3fc;
+}
+QPushButton:pressed {
+    border-top: 4px solid #0284c7;
+    border-left: 4px solid #0284c7;
+    border-bottom: 4px solid #bae6fd;
+    border-right: 4px solid #bae6fd;
+    padding-top: 10px;
+    padding-left: 20px;
+}
+QPushButton {
+    border-image: url(:/images/btn_blue.png) 8 8 8 8 stretch;
+    border-width: 8px;
+    color: #0f172a;
+}
+int fontId = QFontDatabase::addApplicationFont(&quot;:/fonts/ArcadeClassic.ttf&quot;);
+QString family = QFontDatabase::applicationFontFamilies(fontId).at(0);
+QFont pixelFont(family, 14);
+pixelFont.setStyleStrategy(QFont::NoAntialias);
+ui-&gt;pushButton_4-&gt;setFont(pixelFont);</string>
     </property>
     <property name="text">
      <string>Four In A Row</string>
@@ -82,8 +150,8 @@
    <widget class="QPushButton" name="misereButton">
     <property name="geometry">
      <rect>
-      <x>102</x>
-      <y>250</y>
+      <x>600</x>
+      <y>0</y>
       <width>141</width>
       <height>29</height>
      </rect>
@@ -95,8 +163,8 @@
    <widget class="QPushButton" name="diamondButton">
     <property name="geometry">
      <rect>
-      <x>102</x>
-      <y>290</y>
+      <x>20</x>
+      <y>40</y>
       <width>141</width>
       <height>29</height>
      </rect>
@@ -108,8 +176,8 @@
    <widget class="QPushButton" name="memoryButton">
     <property name="geometry">
      <rect>
-      <x>100</x>
-      <y>330</y>
+      <x>180</x>
+      <y>40</y>
       <width>141</width>
       <height>29</height>
      </rect>
@@ -121,8 +189,8 @@
    <widget class="QPushButton" name="infinityButton">
     <property name="geometry">
      <rect>
-      <x>100</x>
-      <y>370</y>
+      <x>340</x>
+      <y>40</y>
       <width>141</width>
       <height>29</height>
      </rect>
@@ -134,8 +202,8 @@
    <widget class="QPushButton" name="pyramidButton">
     <property name="geometry">
      <rect>
-      <x>100</x>
-      <y>410</y>
+      <x>520</x>
+      <y>40</y>
       <width>141</width>
       <height>29</height>
      </rect>
@@ -147,8 +215,8 @@
    <widget class="QPushButton" name="xo4x4Button">
     <property name="geometry">
      <rect>
-      <x>100</x>
-      <y>450</y>
+      <x>670</x>
+      <y>40</y>
       <width>141</width>
       <height>29</height>
      </rect>
@@ -157,19 +225,112 @@
      <string>Tic-Tac-Toe 4x4 </string>
     </property>
    </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>230</y>
+      <width>171</width>
+      <height>181</height>
+     </rect>
+    </property>
+    <property name="sizePolicy">
+     <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+      <horstretch>130</horstretch>
+      <verstretch>130</verstretch>
+     </sizepolicy>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">ui-&gt;label-&gt;setAlignment(Qt::AlignCenter);
+ui-&gt;label-&gt;setPixmap(QPixmap(&quot;:/images/SUS.png&quot;).scaled(171, 181, Qt::KeepAspectRatio, Qt::FastTransformation));</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="resources.qrc">:/image/images/SUS.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>220</x>
+      <y>230</y>
+      <width>171</width>
+      <height>181</height>
+     </rect>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>16777215</width>
+      <height>261</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">ui-&gt;label_2-&gt;setAlignment(Qt::AlignCenter);
+ui-&gt;label_2-&gt;setPixmap(QPixmap(&quot;:/images/fourInaRow.png&quot;).scaled(171,181, Qt::KeepAspectRatio, Qt::FastTransformation));</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="resources.qrc">:/image/images/fourInaRow.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_3">
+    <property name="geometry">
+     <rect>
+      <x>-10</x>
+      <y>-10</y>
+      <width>1651</width>
+      <height>871</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="resources.qrc">:/image/images/bg.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <zorder>label_3</zorder>
+   <zorder>wordGameButton</zorder>
+   <zorder>TicTacToe5x5</zorder>
+   <zorder>Obstacles6x6</zorder>
+   <zorder>susButton</zorder>
+   <zorder>fourInARowButton</zorder>
+   <zorder>misereButton</zorder>
+   <zorder>diamondButton</zorder>
+   <zorder>memoryButton</zorder>
+   <zorder>infinityButton</zorder>
+   <zorder>pyramidButton</zorder>
+   <zorder>xo4x4Button</zorder>
+   <zorder>label</zorder>
+   <zorder>label_2</zorder>
   </widget>
   <widget class="QMenuBar" name="menubar">
    <property name="geometry">
     <rect>
      <x>0</x>
      <y>0</y>
-     <width>800</width>
+     <width>1664</width>
      <height>25</height>
     </rect>
    </property>
   </widget>
   <widget class="QStatusBar" name="statusbar"/>
  </widget>
- <resources/>
+ <resources>
+  <include location="resources.qrc"/>
+ </resources>
  <connections/>
 </ui>
