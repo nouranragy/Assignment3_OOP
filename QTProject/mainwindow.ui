@@ -665,44 +665,6 @@ ui-&gt;label_2-&gt;setPixmap(QPixmap(&quot;:/images/fourInaRow.png&quot;).scaled
      <bool>true</bool>
     </property>
    </widget>
-   <widget class="QLabel" name="label_10">
-    <property name="geometry">
-     <rect>
-      <x>90</x>
-      <y>460</y>
-      <width>181</width>
-      <height>171</height>
-     </rect>
-    </property>
-    <property name="text">
-     <string/>
-    </property>
-    <property name="pixmap">
-     <pixmap resource="resources.qrc">:/image/images/pyramid.webp</pixmap>
-    </property>
-    <property name="scaledContents">
-     <bool>true</bool>
-    </property>
-   </widget>
-   <widget class="QLabel" name="label_11">
-    <property name="geometry">
-     <rect>
-      <x>300</x>
-      <y>460</y>
-      <width>181</width>
-      <height>171</height>
-     </rect>
-    </property>
-    <property name="text">
-     <string/>
-    </property>
-    <property name="pixmap">
-     <pixmap resource="resources.qrc">:/image/images/xo4x4.webp</pixmap>
-    </property>
-    <property name="scaledContents">
-     <bool>true</bool>
-    </property>
-   </widget>
    <widget class="QLabel" name="label_12">
     <property name="geometry">
      <rect>
@@ -760,6 +722,44 @@ ui-&gt;label_2-&gt;setPixmap(QPixmap(&quot;:/images/fourInaRow.png&quot;).scaled
      <bool>true</bool>
     </property>
    </widget>
+   <widget class="QLabel" name="label_5">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>460</y>
+      <width>168</width>
+      <height>168</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="resources.qrc">:/image/images/pyramid.jpg</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_10">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>460</y>
+      <width>170</width>
+      <height>170</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="resources.qrc">:/image/images/xo4x4.jpg</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
    <zorder>label_3</zorder>
    <zorder>wordGameButton</zorder>
    <zorder>TicTacToe5x5</zorder>
@@ -779,21 +779,13 @@ ui-&gt;label_2-&gt;setPixmap(QPixmap(&quot;:/images/fourInaRow.png&quot;).scaled
    <zorder>label_9</zorder>
    <zorder>misereButton</zorder>
    <zorder>memoryButton</zorder>
-   <zorder>label_10</zorder>
-   <zorder>label_11</zorder>
    <zorder>label_12</zorder>
    <zorder>label_13</zorder>
    <zorder>label_14</zorder>
+   <zorder>label_5</zorder>
+   <zorder>label_10</zorder>
   </widget>
   <widget class="QMenuBar" name="menubar">
-   <property name="geometry">
-    <rect>
-     <x>0</x>
-     <y>0</y>
-     <width>1664</width>
-     <height>26</height>
-    </rect>
-   </property>
    <widget class="QMenu" name="menuFCAI_BOARD_GAMES">
     <property name="title">
      <string>FCAI BOARD GAMES</string>
